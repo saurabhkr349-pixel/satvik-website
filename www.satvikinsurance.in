@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Satvik Motor Insurance Centre</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #0a3d62;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+nav {
+  background: #3c6382;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 20px;
+}
+
+.hero {
+  background: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70') no-repeat center/cover;
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.services {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.service-box {
+  flex: 1;
+  min-width: 200px;
+  padding: 15px;
+  background: #f1f1f1;
+  border-radius: 8px;
+}
+
+footer {
+  background: #0a3d62;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h1>Satvik Motor Insurance Centre</h1>
+  <p>Your Trusted Insurance Partner</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#services">Services</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+  <h2>Protect Your Vehicle Today</h2>
+  <p>Fast, Easy & Reliable Insurance Services</p>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="service-box">
+      <h3>Bike Insurance</h3>
+      <p>Affordable and quick bike insurance plans.</p>
+    </div>
+    <div class="service-box">
+      <h3>Car Insurance</h3>
+      <p>Secure your car with best coverage options.</p>
+    </div>
+    <div class="service-box">
+      <h3>Renewal Services</h3>
+      <p>Easy and fast insurance renewal.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p><strong>Mobile:</strong> 9661999370</p>
+  <p><strong>Address:</strong> Your Shop Address Here</p>
+</section>
+
+<footer>
+  <p>© 2026 Satvik Motor Insurance Centre</p>
+</footer>
+
+</body>
+</html>
